@@ -20,15 +20,13 @@ class Solution {
 
         while(!q.isEmpty()){
             int size = q.size();
-             boolean foundX = false;
+            boolean foundX = false;
             boolean foundY = false;
 
             for(int i = 0; i<size; i++){
 
                 TreeNode curr = q.poll();   
 
-                
-                
                 if(curr.left != null){
                 if(curr.left.val == x){
                     foundX = true;
